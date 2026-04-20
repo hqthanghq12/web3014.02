@@ -26,6 +26,16 @@ class SinhVien {
     public $maSinhVien; 
     public $ngaySinh;
     public $diemTrungBinh;
+    // Phương thức khởi tạo (constructor): 
+    // là một phương thức đặc biệt được gọi tự động khi tạo đối tượng từ lớp
+    // Công thức: function __construct(tham_số) { code triển khai }
+    // Tham số có thể có hoặc không, nếu có thì cách nhau bằng dấu phẩy
+    public function __construct($hoTen, $maSinhVien, $ngaySinh, $diemTrungBinh) {
+        $this->hoTen = $hoTen;
+        $this->maSinhVien = $maSinhVien;
+        $this->ngaySinh = $ngaySinh;
+        $this->diemTrungBinh = $diemTrungBinh;
+    }
     // Phương thức (Hiểu đơn giản là các hàm trong lớp)
     // Công thức: phạm vi truy cập 
     // function tên_phương_thức(tham_số) 
@@ -63,7 +73,8 @@ class SinhVien {
 }
 // Khởi tạo đối tượng từ lớp SinhVien
 // Công thức: $tên_biến = new TênLớp();
-$sv = new SinhVien(); // Tạo ra một đối tượng có tên là $sv từ lớp SinhVien
+// Nếu lớp có phương thức khởi tạo thì phải truyền giá trị vào trong dấu ngoặc đơn
+$sv = new SinhVien("Nguyễn Văn A", "SV001", "01/01/2000", 8.5); // Tạo ra một đối tượng có tên là $sv từ lớp SinhVien
 // Gán giá trị cho thuộc tính của đối tượng
 // Công thức: $tên_biến(tên biến được gán khởi tạo)->tên_thuộc_tính = giá_trị;
 // $sv->hoTen = "Nguyễn Văn A"; // Phạm vi truy cập không cho phép
